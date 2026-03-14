@@ -1,0 +1,52 @@
+<table border='1'>
+    <tr>
+        <td colspan='10' style='text-align:center;font-size:18px;font-weight:bold;'>
+            Annai Velankanni's College of Arts & Science
+        </td>
+    </tr>
+    <tr>
+        <td colspan='10' style='text-align:center;font-weight:bold;'>
+            Event Report
+        </td>
+    </tr>
+    <tr>
+        <td colspan='10' style='text-align:center;'>
+            From: 01-02-2026 To: 19-02-2026
+        </td>
+    </tr><tr><td colspan='10'>&nbsp;</td></tr>
+    <tr style='font-weight:bold;background:#f2f2f2;'>
+        <th>S.No</th>
+        <th>Date</th>
+        <th>Programme Type</th>
+        <th>Venue</th>
+        <th>Name Of Event</th>
+        <th>Topic</th>
+        <th>Level</th>
+        <th>ISSN/ISBN</th>
+        <th>Chief Guest</th>
+        <th>Participation</th>
+    </tr>
+        <tr>
+            <td>1</td>
+            <td>2026-02-11 - 2026-02-18</td>
+            <td>Attended</td>
+            <td>chennai</td>
+            <td>SISTA26K</td>
+            <td>MEGA SHOW</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td>Staff</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>2026-02-11 - 2026-02-18</td>
+            <td>Attended</td>
+            <td>chennai</td>
+            <td>SISTA26KK</td>
+            <td>MEGA SHOW</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td>Staff</td>
+        </tr></table>
